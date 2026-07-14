@@ -1,0 +1,10 @@
+torch
+torchvision
+numpy<2
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+reportlab
+pandas
+httpx
